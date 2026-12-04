@@ -1,0 +1,7 @@
+name = "stonkbell"
+main = "src/index.js"
+compatibility_date = "2026-12-04"
+
+# Free Workers plan: *.workers.dev subdomain, no payment required.
+# No secrets, no bindings, no environment variables needed.
+# The upstream Coinbase Tokenized Stocks API is public and keyless.

@@ -1,0 +1,1 @@
+{"description":"Cloudflare Worker proxy for the Coinbase Tokenized Stocks API (StonkBell - Base Stocks Maxxing)","devDependencies":{"wrangler":"^4.0.0"},"name":"stonkbell-worker","private":true,"scripts":{"deploy":"wrangler deploy","dev":"wrangler dev"},"version":"1.0.0"}
